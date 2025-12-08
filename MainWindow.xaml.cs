@@ -1,11 +1,13 @@
 ﻿using lab3.IO.Files;
 using lab3.IO.Load;
+using lab3.IO.Save;
 using System.IO;
 using System.Net.Http;
 using System.Text;
 using System.Text.RegularExpressions;
 using System.Windows;
 using System.Windows.Controls;
+using System.Windows.Documents;
 
 namespace lab3
 {
@@ -67,7 +69,7 @@ namespace lab3
         {
             if (!string.IsNullOrEmpty(_path))
             {
-                System.IO.File.WriteAllText(_path, sourceTextBox.Text);
+                Save(sourceTextBox.Text, _path);
             }
             else SaveAsFile();
         }
@@ -248,6 +250,29 @@ namespace lab3
 
             return sb.ToString();
         }
+
+        void Save(string content, string path)
+        {
+            var saver = null as Saver;
+
+            switch (Path.GetExtension(path).ToLower())
+            {
+                case ".txt":
+                    saver = new TxtFile().GetSaver();
+                    break;
+                case ".html":
+                    saver = new HtmlFile().GetSaver();
+                    break;
+                case ".bin":
+                    saver = new BinFile().GetSaver();
+                    break;
+            }
+
+            if (saver is null)
+                throw new Exception("Даний формат файлу не підтримується.");
+
+            saver!.Save(content, path);
+        }
         void SaveAsFile()
         {
             var dialog = new Microsoft.Win32.SaveFileDialog();
@@ -257,7 +282,16 @@ namespace lab3
 
             if (result == true)
             {
-                System.IO.File.WriteAllText(dialog.FileName, sourceTextBox.Text);
+                try
+                {
+                    Save(sourceTextBox.Text, dialog.FileName);
+                } 
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Помилка збереження файлу: " + ex.Message,
+                        "Помилка", MessageBoxButton.OK, MessageBoxImage.Error);
+                    return;
+                }
 
                 _path = dialog.FileName;
                 filePathTextBox.Text = _path;
