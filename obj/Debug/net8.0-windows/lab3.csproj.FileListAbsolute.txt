@@ -1,0 +1,252 @@
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\App.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\bin\Debug\net8.0-windows\lab3.exe
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\bin\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\bin\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab3\lab3\obj\Debug\net8.0-windows\ref\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.exe
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.pdb
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\App.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.pdb
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\ref\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\TextStats.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\TextStats.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.exe
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\bin\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\TextStats.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\App.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\TextStats.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\ref\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\StatsWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab4\lab3\obj\Debug\net8.0-windows\StatsWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\lab3.exe
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\StatsWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\TextStats.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\App.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\StatsWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\TextStats.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\ref\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.csproj.AssemblyReference.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\ResponseWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\ResponseWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab5\lab3\obj\Debug\net8.0-windows\lab3.csproj.Up2Date
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.exe
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.csproj.AssemblyReference.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ResponseWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\StatsWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\TextStats.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\App.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ResponseWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\StatsWindow.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\TextStats.baml
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.csproj.Up2Date
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ref\lab3.dll
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ChangesWindow.g.cs
+E:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ChangesWindow.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.exe
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\lab3.pdb
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.csproj.AssemblyReference.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ChangesWindow.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ResponseWindow.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\StatsWindow.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\TextStats.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\App.g.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ChangesWindow.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ResponseWindow.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\StatsWindow.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\TextStats.baml
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.csproj.Up2Date
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.pdb
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+D:\OneDrive\Лабораторні\Основи програмної інженерії\lab11\lab3\obj\Debug\net8.0-windows\ref\lab3.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.csproj.AssemblyReference.cache
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\ChangesWindow.g.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\ResponseWindow.g.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\StatsWindow.g.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\TextStats.g.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\App.g.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.cache
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3_MarkupCompile.lref
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\refint\lab3.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\lab3.exe
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\lab3.deps.json
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\lab3.runtimeconfig.json
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\lab3.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\lab3.pdb
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.AvalonDock.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\Xceed.Wpf.Toolkit.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\de\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\es\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\fr\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\hu\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\it\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\ro\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\ru\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\sv\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\bin\Debug\net8.0-windows\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\ChangesWindow.baml
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\MainWindow.baml
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\ResponseWindow.baml
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\StatsWindow.baml
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\TextStats.baml
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.g.resources
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.GeneratedMSBuildEditorConfig.editorconfig
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfoInputs.cache
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.AssemblyInfo.cs
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.csproj.CoreCompileInputs.cache
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.csproj.Up2Date
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\lab3.genruntimeconfig.cache
+E:\OneDrive\Лабораторні\ОПІ\IDZ\lab3\obj\Debug\net8.0-windows\ref\lab3.dll

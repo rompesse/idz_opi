@@ -1,0 +1,19 @@
+﻿<Window x:Class="lab3.ChangesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab3"
+        mc:Ignorable="d"
+        Title="ChangesWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="0.15*"></RowDefinition>
+            <RowDefinition Height="0.85*"></RowDefinition>
+        </Grid.RowDefinitions>
+        <Label Content="Історія змін" FontWeight="Bold" 
+           FontSize="16" HorizontalAlignment="Center" 
+           VerticalAlignment="Center"/>
+        <DataGrid Name="changesGrid" Grid.Row="1" AutoGenerateColumns="True"></DataGrid>
+    </Grid>
+</Window>

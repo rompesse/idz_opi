@@ -1,0 +1,76 @@
+﻿<Window x:Class="lab3.TextStats"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:lab3"
+        mc:Ignorable="d"
+        Title="TextStats" Height="230" Width="500">
+    <StackPanel>
+        <Label FontWeight="Bold" HorizontalAlignment="Center"
+           Content="Інформація про файл:"></Label>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+                <RowDefinition></RowDefinition>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition></ColumnDefinition>
+                <ColumnDefinition></ColumnDefinition>
+            </Grid.ColumnDefinitions>
+            <StackPanel Orientation="Horizontal">
+                <Label Content="Розмір (кб):"/>
+                <Label Name="sizeLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Orientation="Horizontal">
+                <Label Content="К-ть символів:"/>
+                <Label Name="charCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Orientation="Horizontal">
+                <Label Content="К-ть абзаців:"/>
+                <Label Name="paragraphCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="3" Orientation="Horizontal">
+                <Label Content="К-ть цифр:"/>
+                <Label Name="numberCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="4" Orientation="Horizontal">
+                <Label Content="К-ть спец. символів:"/>
+                <Label Name="symbolCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="5" Orientation="Horizontal">
+                <Label Content="К-ть знаків пунктуації:"/>
+                <Label Name="punctuationCountLabel" Content="0000"/>
+            </StackPanel>
+
+            <StackPanel Grid.Column="1" Orientation="Horizontal">
+                <Label Content="К-ть порожніх рядків:"/>
+                <Label Name="emptyLineCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="1" Grid.Column="1" Orientation="Horizontal">
+                <Label Content="К-ть авторських сторінок:"></Label>
+                <Label Name="pageCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="2" Grid.Column="1" Orientation="Horizontal">
+                <Label Content="К-ть голосних:"/>
+                <Label Name="vowelCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal">
+                <Label Content="К-ть приголосних:"/>
+                <Label Name="consonantCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="4" Grid.Column="1" Orientation="Horizontal">
+                <Label Content="К-ть кирилічних літер:"/>
+                <Label Name="cyrillicCountLabel" Content="0000"/>
+            </StackPanel>
+            <StackPanel Grid.Row="5" Grid.Column="1" Orientation="Horizontal">
+                <Label Content="К-ть латинських літер:"/>
+                <Label Name="latinCountLabel" Content="0000"/>
+            </StackPanel>
+        </Grid>
+    </StackPanel>
+</Window>
