@@ -10,7 +10,7 @@ namespace lab3.IO.Files
 {
     public abstract class File
     {
-        public abstract Saver Save();
-        public abstract Loader Load();
+        public abstract Saver GetSaver();
+        public abstract Loader GetLoader();
     }
 }

@@ -10,11 +10,11 @@ namespace lab3.IO.Files
 {
     public class BinFile : File
     {
-        public override Saver Save()
+        public override Saver GetSaver()
         {
             return new BinSaver();
         }
-        public override Loader Load()
+        public override Loader GetLoader()
         {
             return new BinLoader();
         }

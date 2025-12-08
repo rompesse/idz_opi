@@ -12,9 +12,9 @@
       }
     ],
     "additionalProbingPaths": [
-      "C:\\Users\\grish\\.dotnet\\store\\|arch|\\|tfm|",
-      "C:\\Users\\grish\\.nuget\\packages",
-      "K:\\VS2022\\Other\\NuGetPackages"
+      "C:\\Users\\rompesse\\.dotnet\\store\\|arch|\\|tfm|",
+      "C:\\Users\\rompesse\\.nuget\\packages",
+      "E:\\VS_Shared\\NuGetPackages"
     ],
     "configProperties": {
       "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": true,

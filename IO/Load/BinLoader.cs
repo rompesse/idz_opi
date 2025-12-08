@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.IO;
 
 namespace lab3.IO.Load
 {
@@ -10,7 +11,7 @@ namespace lab3.IO.Load
     {
         public override string Load(string path)
         {
-            throw new NotImplementedException();
+            return Encoding.UTF8.GetString(File.ReadAllBytes(path));
         }
     }
 }

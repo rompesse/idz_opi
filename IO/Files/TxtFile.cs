@@ -10,11 +10,11 @@ namespace lab3.IO.Files
 {
     public class TxtFile : File
     {
-        public override Saver Save()
+        public override Saver GetSaver()
         {
             return new TxtSaver();
         }
-        public override Loader Load()
+        public override Loader GetLoader()
         {
             return new TxtLoader();
         }

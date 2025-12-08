@@ -1,4 +1,5 @@
 ﻿using lab3.IO.Files;
+using lab3.IO.Load;
 using System.IO;
 using System.Net.Http;
 using System.Text;
@@ -33,8 +34,30 @@ namespace lab3
 
             if (result == true)
             {
+                var loader = null as Loader;
+                var data = string.Empty;
                 _path = dialog.FileName;
-                var data = ReadFile(_path);
+
+                switch (Path.GetExtension(_path).ToLower())
+                {
+                    case ".txt":
+                        loader = new TxtFile().GetLoader();
+                        break;
+                    case ".html":
+                        loader = new HtmlFile().GetLoader();
+                        break;
+                    case ".bin":
+                        loader = new BinFile().GetLoader();
+                        break;
+                }
+
+                if (loader is null)
+                {
+                    MessageBox.Show("Даний формат файлу не підтримується.",
+                        "Помилка", MessageBoxButton.OK, MessageBoxImage.Error);
+                }
+
+                data = Format(loader!.Load(_path));
 
                 filePathTextBox.Text = _path;
                 sourceTextBox.Text = data;
@@ -180,14 +203,11 @@ namespace lab3
             changesWindow.Show();
         }
 
-        string ReadFile(string path)
+        string ReadFile(Loader factory, string path)
         {
             try
             {
-                using (StreamReader reader = new StreamReader(path, Encoding.UTF8))
-                {
-                    return reader.ReadToEnd();
-                }
+                return factory.Load(path);
             }
             catch (IOException ex)
             {
