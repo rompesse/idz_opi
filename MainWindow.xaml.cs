@@ -30,7 +30,10 @@ namespace lab3
         private void OpenFileButton_Click(object sender, RoutedEventArgs e)
         {
             var dialog = new Microsoft.Win32.OpenFileDialog();
-            dialog.Filter = "All files|*.*";
+            dialog.Filter = "Text files (*.txt)|*.txt|" +
+                "Html files (*.html)|*.html|" +
+                "Binary files (*.bin)|*.bin|" +
+                "All files|*.*";
 
             bool? result = dialog.ShowDialog();
 
@@ -276,7 +279,10 @@ namespace lab3
         void SaveAsFile()
         {
             var dialog = new Microsoft.Win32.SaveFileDialog();
-            dialog.Filter = "Text files (*.txt)|*.txt|All files|*.*";
+            dialog.Filter = "Text files (*.txt)|*.txt|" +
+                "Html files (*.html)|*.html|" +
+                "Binary files (*.bin)|*.bin|" +
+                "All files|*.*";
 
             bool? result = dialog.ShowDialog();
 

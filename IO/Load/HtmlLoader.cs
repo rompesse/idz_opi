@@ -12,16 +12,15 @@ namespace lab3.IO.Load
     {
         public override string Load(string path)
         {
-            var regex = new Regex("<p>(\\s|.){1,}</p>");
+            var regex = new Regex("<p>(.*?)</p>", RegexOptions.Singleline);
             var html = File.ReadAllText(path);
-            var content = regex.Matches(html)[0].Value;
-            var separators = new string[] { "<p>", "</p>" };
+            var content = regex.Matches(html);
             var result = new StringBuilder();
 
-            foreach (var item in content.Split(separators, 
-                StringSplitOptions.RemoveEmptyEntries))
+            foreach (Match item in content)
             {
-                result.Append(item);
+                result.AppendLine(item.Groups[1].Value.TrimStart().TrimEnd());
+                result.AppendLine();
             }
 
             return result.ToString();
