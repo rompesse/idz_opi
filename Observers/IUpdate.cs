@@ -6,8 +6,8 @@ using System.Threading.Tasks;
 
 namespace lab3.Observers
 {
-    public interface IRemoveWord
+    public interface IUpdate
     {
-        void OnRemoveWord(object? sender, RemoveWordEventArgs e);
+        void OnNotified(object? sender, ChangesEventArgs e);
     }
 }

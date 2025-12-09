@@ -69,7 +69,7 @@
             <Button Content="Завантажити" Margin="20 0 20 0"
                     Click="Request_Click"></Button>
         </DockPanel>
-        <Label Grid.Row="5" Name="statusLabel" Content="statusLabel"
+        <Label Grid.Row="5" Name="statusLabel" Content="Кількість видалених слів: 0"
                VerticalAlignment="Center"></Label>
     </Grid>
 </Window>

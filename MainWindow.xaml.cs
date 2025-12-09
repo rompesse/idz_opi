@@ -12,17 +12,17 @@ using System.Windows.Documents;
 
 namespace lab3
 {
-    public partial class MainWindow : Window, IRemoveWord
+    public partial class MainWindow : Window, IUpdate
     {
         private static readonly HttpClient _client = new HttpClient();
-        private RemoveWord _removeWord = new RemoveWord();
+        private SourceChange _srcChanges = new SourceChange();
         private string _content = string.Empty;
         private string _path;
         public MainWindow()
         {
             InitializeComponent();
             _path = string.Empty;
-            _removeWord.Attach(this);
+            _srcChanges.Attach(this);
         }
 
         private void NewFile_Click(object sender, RoutedEventArgs e)
@@ -200,9 +200,41 @@ namespace lab3
                     var newWordsCount = CountWord(sourceTextBox.Text);
 
                     changeType = ChangesType.Removed;
-                    _removeWord.OnRemove(Math.Max(0, oldWordsCount - newWordsCount));
+                    _srcChanges.Notify(sourceTextBox, 
+                        new ChangesEventArgs { 
+                            Description = "Кількість видалених слів", 
+                            Count = Math.Max(0, oldWordsCount - newWordsCount)
+                        });
                 }
-                    
+                else
+                {
+                    var oldParagraphsCount = CountParagraphs(_content);
+                    var newParagraphsCount = CountParagraphs(sourceTextBox.Text);
+
+                    if (_path != string.Empty)
+                    {
+                        var desc = string.Empty;
+                        try
+                        {
+                            Save(sourceTextBox.Text, _path);
+                            desc = "Зміни збережено у файл.";
+                        }
+                        catch (Exception ex)
+                        {
+                            desc = "Помилка збереження файлу: " + ex.Message;
+                        }
+                        finally
+                        {
+                            _srcChanges.Notify(sourceTextBox,
+                            new ChangesEventArgs
+                            {
+                                Description = desc,
+                                Count = null
+                            });
+                        }
+                    }
+                }
+
                 charIndex = change.Offset;
             }
 
@@ -351,9 +383,19 @@ namespace lab3
                     StringSplitOptions.RemoveEmptyEntries).Length;
         }
 
-        public void OnRemoveWord(object? sender, RemoveWordEventArgs e)
+        int CountParagraphs(string text)
         {
-            statusLabel.Content = $"Кількість видалених слів: {e.Count}";
+            if (string.IsNullOrEmpty(text))
+                return 0;
+
+            return text.Split(new string[] { "\r\n" },
+                    StringSplitOptions.RemoveEmptyEntries).Length;
+        }
+
+        public void OnNotified(object? sender, ChangesEventArgs e)
+        {
+            statusLabel.Content = $"{e.Description}" +
+                $"{(e.Count is null ? "" : $": {e.Count}")}";
         }
     }
 }
