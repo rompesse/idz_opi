@@ -1,6 +1,7 @@
 ﻿using lab3.IO.Files;
 using lab3.IO.Load;
 using lab3.IO.Save;
+using lab3.Observers;
 using System.IO;
 using System.Net.Http;
 using System.Text;
@@ -11,14 +12,17 @@ using System.Windows.Documents;
 
 namespace lab3
 {
-    public partial class MainWindow : Window
+    public partial class MainWindow : Window, IRemoveWord
     {
         private static readonly HttpClient _client = new HttpClient();
+        private RemoveWord _removeWord = new RemoveWord();
+        private string _content = string.Empty;
         private string _path;
         public MainWindow()
         {
             InitializeComponent();
             _path = string.Empty;
+            _removeWord.Attach(this);
         }
 
         private void NewFile_Click(object sender, RoutedEventArgs e)
@@ -191,7 +195,14 @@ namespace lab3
             foreach (var change in e.Changes)
             {
                 if (change.RemovedLength > 0)
+                {
+                    var oldWordsCount = CountWord(_content);
+                    var newWordsCount = CountWord(sourceTextBox.Text);
+
                     changeType = ChangesType.Removed;
+                    _removeWord.OnRemove(Math.Max(0, oldWordsCount - newWordsCount));
+                }
+                    
                 charIndex = change.Offset;
             }
 
@@ -201,6 +212,7 @@ namespace lab3
                 changeType);
 
             Logs.Instance.LogsList.Add(log);
+            _content = sourceTextBox.Text;
         }
         private void Changes_Click(object sender, RoutedEventArgs e)
         {
@@ -327,6 +339,21 @@ namespace lab3
             }
 
             return result;
+        }
+
+        int CountWord(string text)
+        {
+            if (string.IsNullOrEmpty(text))
+                return 0;
+
+            return text.Split(new char[] { ' ', '\n', '\r', '\t', '.', ',',
+                    '!', '?' },
+                    StringSplitOptions.RemoveEmptyEntries).Length;
+        }
+
+        public void OnRemoveWord(object? sender, RemoveWordEventArgs e)
+        {
+            statusLabel.Content = $"Кількість видалених слів: {e.Count}";
         }
     }
 }
